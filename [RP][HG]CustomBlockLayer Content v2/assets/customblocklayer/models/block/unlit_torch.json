@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_torch",
+  "textures": {
+    "torch": "customblocklayer:cbl/torches/unlit_torch/unlit_torch"
+  }
+}
